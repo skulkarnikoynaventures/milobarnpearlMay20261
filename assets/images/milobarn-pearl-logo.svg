@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 220" role="img" aria-labelledby="title desc">
+<title id="title">MiloBarn Pearl Logo</title>
+<desc id="desc">Premium farm-inspired MiloBarn Pearl logo with barn, pearl, millet stalks, and research mark.</desc>
+<defs>
+  <linearGradient id="gold" x1="0" x2="1" y1="0" y2="1">
+    <stop offset="0%" stop-color="#d8b66b"/>
+    <stop offset="55%" stop-color="#b98f4d"/>
+    <stop offset="100%" stop-color="#8b6738"/>
+  </linearGradient>
+  <linearGradient id="pearl" x1="0" x2="1" y1="0" y2="1">
+    <stop offset="0%" stop-color="#ffffff"/>
+    <stop offset="55%" stop-color="#efe7d8"/>
+    <stop offset="100%" stop-color="#b9ad96"/>
+  </linearGradient>
+</defs>
+<rect width="720" height="220" rx="28" fill="#fbf6ea"/>
+<path d="M80 120 C150 34 285 26 360 92 C435 26 570 34 640 120" fill="none" stroke="url(#gold)" stroke-width="7" stroke-linecap="round"/>
+<g transform="translate(282 31)">
+  <path d="M78 58 L38 30 L-2 58 V102 H158 V58 L118 30 Z" fill="#40563f"/>
+  <path d="M28 102 V66 H128 V102" fill="#f4ead7"/>
+  <path d="M48 102 V76 H108 V102" fill="#40563f"/>
+  <path d="M38 30 L78 2 L118 30" fill="none" stroke="#b98f4d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="66" y="43" width="24" height="23" fill="#f4ead7"/>
+</g>
+<g transform="translate(92 64)" fill="none" stroke="#40563f" stroke-width="5" stroke-linecap="round">
+  <path d="M0 86 C28 45 42 18 52 0"/>
+  <path d="M34 35 C17 31 6 22 0 10"/>
+  <path d="M45 17 C30 14 19 5 15 -8"/>
+  <path d="M54 2 C67 11 78 20 86 35"/>
+  <circle cx="12" cy="74" r="8" fill="#b98f4d" stroke="none"/>
+  <circle cx="23" cy="60" r="8" fill="#b98f4d" stroke="none"/>
+  <circle cx="33" cy="46" r="8" fill="#b98f4d" stroke="none"/>
+</g>
+<g transform="translate(628 64) scale(-1,1)" fill="none" stroke="#40563f" stroke-width="5" stroke-linecap="round">
+  <path d="M0 86 C28 45 42 18 52 0"/>
+  <path d="M34 35 C17 31 6 22 0 10"/>
+  <path d="M45 17 C30 14 19 5 15 -8"/>
+  <path d="M54 2 C67 11 78 20 86 35"/>
+  <circle cx="12" cy="74" r="8" fill="#b98f4d" stroke="none"/>
+  <circle cx="23" cy="60" r="8" fill="#b98f4d" stroke="none"/>
+  <circle cx="33" cy="46" r="8" fill="#b98f4d" stroke="none"/>
+</g>
+<circle cx="360" cy="135" r="34" fill="url(#pearl)" stroke="url(#gold)" stroke-width="6"/>
+<path d="M260 168 H460" stroke="#b98f4d" stroke-width="4" stroke-linecap="round"/>
+<text x="360" y="197" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="40" font-weight="700" fill="#2e3d31" letter-spacing=".5">MiloBarn Pearl</text>
+<g transform="translate(318 168)" stroke="#40563f" stroke-width="3" fill="none">
+  <circle cx="7" cy="7" r="4" fill="#40563f"/>
+  <circle cx="42" cy="7" r="4" fill="#40563f"/>
+  <circle cx="25" cy="26" r="4" fill="#40563f"/>
+  <path d="M7 7 L42 7 L25 26 Z"/>
+</g>
+</svg>

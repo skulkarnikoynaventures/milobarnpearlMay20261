@@ -1,0 +1,5 @@
+This is a standard multi-page static HTML site. No _redirects file is required.
+Deploy with Cloudflare Pages using:
+Framework preset: None
+Build command: leave blank
+Build output directory: /

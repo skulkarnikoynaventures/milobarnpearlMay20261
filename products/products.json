@@ -1,0 +1,137 @@
+[
+  {
+    "slug": "sorghum-raw-grain-2-lbs",
+    "name": "Sorghum Raw Grain",
+    "size": "2 lbs",
+    "category": "Whole Grain",
+    "hero": "A mild, nutty whole grain for bowls, pilafs, soups, salads, breakfast porridges, and modern grain-forward cooking.",
+    "uses": [
+      "Cook as a rice-style whole grain",
+      "Use in warm grain bowls",
+      "Add to soups and salads",
+      "Toast before cooking for deeper flavor"
+    ],
+    "why": "Sorghum is one of the most important drought-tolerant cereal crops globally. For MiloBarn Pearl, it anchors the brand\u2019s grain platform because it is practical for food use and meaningful for water-conscious cropping systems.",
+    "farmer": "Food-grade sorghum demand can help create diversified outlets beyond commodity channels."
+  },
+  {
+    "slug": "pearl-millet-raw-grain-2-lbs",
+    "name": "Pearl Millet Raw Grain",
+    "size": "2 lbs",
+    "category": "Whole Grain",
+    "hero": "An earthy bajra-style millet for porridges, savory grain dishes, and traditional millet cooking.",
+    "uses": [
+      "Cook into hearty porridge",
+      "Use in khichdi-style dishes",
+      "Mill into fresh flour",
+      "Blend with other grains"
+    ],
+    "why": "Pearl millet is widely valued for toughness, heat tolerance, and low-water relevance. It is one of the clearest crops for explaining the future-facing logic of millets.",
+    "farmer": "Pearl millet can support dryland crop diversification and create a differentiated food-grade market."
+  },
+  {
+    "slug": "proso-millet-raw-grain-2-lbs",
+    "name": "Proso Millet Raw Grain",
+    "size": "2 lbs",
+    "category": "Whole Grain",
+    "hero": "A quick-cooking, delicate millet for breakfast bowls, grain salads, and everyday grain swaps.",
+    "uses": [
+      "Cook as a quick side dish",
+      "Use in grain salads",
+      "Prepare savory breakfast bowls",
+      "Blend into multi-grain mixes"
+    ],
+    "why": "Proso millet is known for short-season production and efficient water use, making it especially relevant for parts of the U.S. Great Plains and other water-limited production systems.",
+    "farmer": "Short-season crops can give growers more flexibility in rotation planning."
+  },
+  {
+    "slug": "foxtail-millet-raw-grain-2-lbs",
+    "name": "Foxtail Millet Raw Grain",
+    "size": "2 lbs",
+    "category": "Whole Grain",
+    "hero": "A clean-flavored ancient millet for upma-style dishes, pilafs, porridge, and premium grain bowls.",
+    "uses": [
+      "Use in savory pilafs",
+      "Prepare upma-style dishes",
+      "Cook into porridge",
+      "Blend with lentils and vegetables"
+    ],
+    "why": "Foxtail millet adds diversity to the millet family. It helps the brand educate consumers that millets are not a single grain, but a broad category with multiple culinary personalities.",
+    "farmer": "A wider millet portfolio creates more opportunities for specialty grain sourcing and consumer education."
+  },
+  {
+    "slug": "sorghum-flour-2-lbs",
+    "name": "Sorghum Flour",
+    "size": "2 lbs",
+    "category": "Flour",
+    "hero": "A neutral, soft flour for gluten-free baking blends, pancakes, cookies, rotis, batters, and sauces.",
+    "uses": [
+      "Use in gluten-free baking blends",
+      "Make pancakes and muffins",
+      "Use in rotis or flatbreads",
+      "Thicken sauces and batters"
+    ],
+    "why": "Sorghum flour is one of the most approachable ways to move sorghum into the American pantry. Its mild flavor gives it strong formulation potential.",
+    "farmer": "Flour applications can help expand food-grade demand for sorghum beyond whole grain formats."
+  },
+  {
+    "slug": "pearl-millet-flour-2-lbs",
+    "name": "Pearl Millet Flour",
+    "size": "2 lbs",
+    "category": "Flour",
+    "hero": "An earthy bajra-style flour for flatbreads, porridges, pancakes, and nutrient-dense baking blends.",
+    "uses": [
+      "Make bajra-style rotis",
+      "Use in hearty pancakes",
+      "Blend into baking mixes",
+      "Cook into porridge"
+    ],
+    "why": "Pearl millet flour connects deep traditional food use with a modern premium pantry format. It is a heritage grain product that can be positioned with contemporary design.",
+    "farmer": "Premium flour positioning can support food-grade pearl millet demand and differentiated sourcing."
+  },
+  {
+    "slug": "cheddar-cheese-sorghum-puffs-4-oz",
+    "name": "Cheddar Cheese Sorghum Puffs",
+    "size": "4 oz",
+    "category": "Puffed Snack",
+    "hero": "Crunchy sorghum puffs with a bold cheddar profile\u2014familiar snacking built around a resilient grain.",
+    "uses": [
+      "Lunchbox snack",
+      "After-school snack",
+      "Retail grab-and-go",
+      "Better grain-based snacking"
+    ],
+    "why": "Puffed snacks lower the barrier to trying sorghum. Consumers can discover the grain in a familiar, enjoyable format before they ever cook with it.",
+    "farmer": "Snack formats can create higher-value demand for grain beyond basic commodity channels."
+  },
+  {
+    "slug": "jalapeno-mint-sorghum-puffs-4-oz",
+    "name": "Jalape\u00f1o Mint Sorghum Puffs",
+    "size": "4 oz",
+    "category": "Puffed Snack",
+    "hero": "A bright, spicy, cooling puff snack with jalape\u00f1o heat and a fresh mint finish.",
+    "uses": [
+      "Bold snack flavor",
+      "Party snack",
+      "Modern ethnic-inspired snacking",
+      "Grab-and-go retail"
+    ],
+    "why": "This product shows the brand\u2019s innovation direction: mainstream snack architecture combined with globally expressive flavor.",
+    "farmer": "Distinctive flavors can make resilient grains feel exciting and premium rather than purely functional."
+  },
+  {
+    "slug": "tangy-millet-bar-40-g",
+    "name": "Tangy Millet Bar",
+    "size": "40 g",
+    "category": "Snack Bar",
+    "hero": "A portable millet-forward bar with a bright tangy profile for travel, school, work, and quick snacking.",
+    "uses": [
+      "Travel snack",
+      "Lunchbox bar",
+      "Desk snack",
+      "Outdoor activity snack"
+    ],
+    "why": "Bars make millet portable and convenient. This is important because category adoption improves when consumers have ready-to-eat entry points.",
+    "farmer": "Bars can introduce millet to new channels and broaden the crop\u2019s consumer-facing relevance."
+  }
+]
